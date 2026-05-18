@@ -102,9 +102,8 @@ ai_workflow_platform/
 ├── frontend/                 # Next.js 15 Frontend
 │   ├── src/
 │   │   ├── app/              # Next.js App Router (Layouts, Pages, Subroutes)
-│   │   │   ├── students/     # Student List, Management, and Analytics Views
-│   │   │   ├── inquiries/    # Inquiries, Lead scoring, and Pipelines
-│   │   │   ├── page.tsx      # Main Dashboard with AI Insights & Charts
+│   │   │   ├── (dashboard)/  # Shared Layout, Dashboard, Students, Inquiries, Courses, Risks
+│   │   │   ├── login/        # Premium credentials portal (NICE UI style)
 │   │   │   └── globals.css   # Main CSS & Tailwind rules
 │   │   ├── components/       # Reusable shadcn/ui elements & Dashboard widgets
 │   │   └── lib/              # Utility methods & Axios instance configuration
